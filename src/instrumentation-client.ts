@@ -28,7 +28,8 @@ if(process.env.NODE_ENV === "production")
   // Enable sending user PII (Personally Identifiable Information)
   // https://docs.sentry.io/platforms/javascript/guides/nextjs/configuration/options/#sendDefaultPii
   sendDefaultPii: true,
-  enabled: process.env.NODE_ENV === "production",
+  // Temporarily disabled. Restore to: process.env.NODE_ENV === "production"
+  enabled: false,
 });
 }
 

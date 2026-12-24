@@ -19,7 +19,10 @@ const nextConfig: NextConfig = {
   }
 };
 
-export default withSentryConfig(nextConfig, {
+// Temporarily disabled. Set to true to re-enable the Sentry build plugin (source map upload, etc.).
+const SENTRY_ENABLED: boolean = false;
+
+export default !SENTRY_ENABLED ? nextConfig : withSentryConfig(nextConfig, {
   // For all available options, see:
   // https://www.npmjs.com/package/@sentry/webpack-plugin#options
 
